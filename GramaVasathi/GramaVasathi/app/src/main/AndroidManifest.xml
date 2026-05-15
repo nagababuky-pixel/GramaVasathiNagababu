@@ -1,0 +1,86 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.gramavasathi">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="GramaVasathi"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GramaVasathi">
+
+        <!-- ========================= -->
+        <!-- 🔐 LOGIN ACTIVITY (START) -->
+        <!-- ========================= -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- ========================= -->
+        <!-- 🏠 MAIN DASHBOARD -->
+        <!-- ========================= -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- ========================= -->
+        <!-- 📋 BOOKING LIST -->
+        <!-- ========================= -->
+        <activity
+            android:name=".BookingListActivity"
+            android:exported="false" />
+
+        <!-- ========================= -->
+        <!-- 📝 BOOKING FORM -->
+        <!-- ========================= -->
+        <activity
+            android:name=".BookingActivity"
+            android:exported="false" />
+
+        <!-- ========================= -->
+        <!-- 🌾 FARM MODULE -->
+        <!-- ========================= -->
+        <activity
+            android:name=".FarmListActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".FarmDetailActivity"
+            android:exported="false" />
+
+        <!-- ========================= -->
+        <!-- 🎓 TRAINING MODULE -->
+        <!-- ========================= -->
+        <activity
+            android:name=".HostTrainingActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".TrainingVideoActivity"
+            android:exported="false" />
+
+        <!-- ========================= -->
+        <!-- 🚜 EXPERIENCE MODULE -->
+        <!-- ========================= -->
+        <activity
+            android:name=".ExperienceListActivity"
+            android:exported="false"
+            android:label="@string/farm_experiences" />
+
+        <activity
+            android:name=".CulturalGuideActivity"
+            android:exported="false"
+            android:label="@string/cultural_guide" />
+
+    </application>
+
+</manifest>

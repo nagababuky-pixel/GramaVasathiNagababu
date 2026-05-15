@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- App Title -->
+        <TextView
+            android:id="@+id/txtTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginTop="40dp"/>
+
+        <!-- Subtitle -->
+        <TextView
+            android:id="@+id/txtSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/welcome_subtitle"
+            android:textSize="16sp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="30dp"/>
+
+        <!-- View Farm Stays Button -->
+        <Button
+            android:id="@+id/btnViewFarms"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/view_farms"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Farm Experiences Button -->
+        <Button
+            android:id="@+id/btnExperiences"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/farm_experiences"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#2E7D32"/>
+
+        <!-- Cultural Guide Button -->
+        <Button
+            android:id="@+id/btnCulturalGuide"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/cultural_guide"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#4CAF50"/>
+
+        <!-- Host Training Button -->
+        <Button
+            android:id="@+id/btnHost"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/host_training"
+            android:layout_marginTop="16dp"/>
+
+        <!-- View Bookings Button (Admin only) -->
+        <Button
+            android:id="@+id/btnAdminViewBookings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View All Bookings"
+            android:layout_marginTop="16dp"
+            android:visibility="gone"/>
+
+        <!-- Logout Button -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Logout"
+            android:layout_marginTop="32dp"
+            style="@style/Widget.MaterialComponents.Button.TextButton"/>
+
+    </LinearLayout>
+
+</ScrollView>

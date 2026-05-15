@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "990954756853",
+    "project_id": "gramavasathi",
+    "storage_bucket": "gramavasathi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990954756853:android:b938d38037c32eebf083bc",
+        "android_client_info": {
+          "package_name": "com.example.gramavasathi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD65Prb4AAQHToMln6S_jpyj3Mt5kzq_oI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
